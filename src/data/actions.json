@@ -1144,14 +1144,14 @@
   },
   {
     "id": "bondi-minnesota-letter",
-    "title": "The Attorney General Ties Federal Enforcement Decisions to a State's Voter Rolls",
+    "title": "After a Border Patrol Shooting, the Attorney General Asks Minnesota for Its Voter Rolls",
     "date": "2026-01-25",
     "category": "data",
     "status": "active",
     "facts": [
       "In January 2026, Attorney General Pam Bondi sent Gov. Tim Walz a letter requesting access to Minnesota's voter rolls for a federal \"compliance review,\" along with the state's Medicaid and SNAP records, and urging repeal of sanctuary policies.",
-      "News outlets across the spectrum reported that the letter tied future federal enforcement decisions in Minnesota to the state's cooperation.",
-      "The demand arrived while federal agents were deployed in Minneapolis, making the leverage explicit: enforcement posture on one side of the scale, voter data on the other."
+      "The letter came after the Minneapolis shooting involving Border Patrol. Bondi called the requests \"simple steps\" that would \"help bring back law and order to Minnesota.\"",
+      "KSTP, which published the letter, noted that it does not say meeting the requests would end ICE operations in the state. DNC Chair Ken Martin called it an attempt \"to extort the state into handing over its voter rolls,\" The Hill reported."
     ],
     "sources": [
       {
@@ -2160,13 +2160,13 @@
   },
   {
     "id": "patel-arrests-soon",
-    "title": "'Arrests Coming Soon' for a Conspiracy 60 Courts Rejected",
+    "title": "'Arrests Coming Soon' for a 2020 Conspiracy That Years of Court Cases Have Not Proved",
     "date": "2026-04-19",
     "category": "referees",
     "status": "threatened",
     "facts": [
       "FBI Director Kash Patel went on Fox News in April 2026 and announced: \"We are going to be making arrests, and it's coming — and I promise you, it's coming soon,\" claiming \"we have the information that backs President Trump's claim\" about 2020. He named no targets and cited no crimes.",
-      "The claims have been rejected by 60+ courts, by Trump's own attorney general (\"no evidence of fraud that would change the outcome\"), and by Trump's own CISA (\"the most secure election in American history\").",
+      "Court cases, recounts, committee probes and press investigations since 2020 \"have not yielded any proof\" of Trump's claims that he won, The Independent has reported. Chris Krebs, then head of the federal Cybersecurity and Infrastructure Security Agency, called the 2020 election \"the most secure in American history\" before Trump fired him, CBS News reported.",
       "Michigan's attorney general read the announcement as an effort to \"sow fresh doubts about electoral integrity ahead of midterms.\""
     ],
     "sources": [
@@ -2177,6 +2177,10 @@
       {
         "text": "The Independent: Patel claims FBI has 'evidence' 2020 election was stolen",
         "url": "https://www.the-independent.com/news/world/americas/us-politics/kash-patel-2020-election-trump-b2960883.html"
+      },
+      {
+        "text": "CBS News: Trump zeroes in on election security. His team has cut thousands of election-focused federal workers. (July 16, 2026)",
+        "url": "https://www.cbsnews.com/news/trump-election-security-cisa-justice-department-fbi-federal-worker-cuts/"
       }
     ],
     "trackerIds": [
