@@ -1023,8 +1023,9 @@
       "The ACLU, the Electronic Privacy Information Center, the League of Women Voters of Alaska, and the Alaska Black Caucus sued in April 2026, asking a court to void the MOU, order the DOJ to destroy all copies, and bar future transfers.",
       "ACLU attorney Theresa J. Lee: the state \"has put both privacy and democracy at serious risk.\" Civil rights groups argue the program is designed to engineer purges of Democratic-leaning voters, voters with immigrant-sounding names, and voters of color.",
       "Alaska is small, but the MOU is a template: if it survives, other Republican-led states can copy it before November.",
-      "The purge then arrived. On July 23, 2026, the state removed 3,048 people from its active voter list, many of them U.S. citizens wrongly flagged as noncitizens by the Alaska DMV. Elections director Carol Beecher blamed \"old data\" and said a normal annual check flags \"more like 200 names,\" not 3,000. Those removed can vote only by producing extra documentation, the exact citizenship-flagging harm this data campaign was warned would cause.",
-      "On October 16, 2026, Alaska Superior Court Judge Adolf Zeman refused to dismiss the suit, writing that the state \"has given DOJ carte blanche to submit whenever it pleases, a list of whosoever names it decides, for whatever reason DOJ determines, for any number of eligible voters.\" The memo also lets DOJ share the data with a private contractor. The claims now go to discovery; DOJ has asked Alaska to remove no voters."
+      "The purge then arrived. On July 23, 2026, the state removed 3,048 people from its active voter list, many of them U.S. citizens wrongly flagged as noncitizens by the Alaska DMV. Elections director Carol Beecher blamed \"old data\" and said a normal annual check flags \"more like 200 names,\" not 3,000. Those removed can vote only by producing extra documentation, the kind of citizenship-flagging harm the lawsuit warned about, though the Alaska Beacon later noted that the removal was a separate state action, not one made under the DOJ agreement.",
+      "On October 16, 2026, Alaska Superior Court Judge Adolf Zeman refused to dismiss the suit, writing that the state \"has given DOJ carte blanche to submit whenever it pleases, a list of whosoever names it decides, for whatever reason DOJ determines, for any number of eligible voters.\" The memo also lets DOJ share the data with a private contractor. The claims now go to discovery; DOJ has asked Alaska to remove no voters.",
+      "On November 23, 2026, hours after the state certified its results, Lt. Gov. Nancy Dahlstrom ended the agreement with the Justice Department, effective immediately: \"The circumstances have now changed, the election has concluded, and the agreement no longer serves a continuing purpose.\" The Division of Elections said the department \"has not identified any potentially ineligible voters\" and that \"No voters were removed from Alaska's voter rolls as a result of the agreement,\" and directed it to destroy the state's confidential voter information, the Alaska Beacon reported. The division said ending the agreement is not an admission of wrongdoing. State Sen. Bill Wielechowski, a Democrat, called the deletion request \"likely meaningless\" and said the real aim was to make the lawsuit go away before the incoming administration could settle the case or produce discovery, Al Jazeera reported; that is his reading. The lawsuit remains open in Anchorage Superior Court."
     ],
     "sources": [
       {
@@ -1054,6 +1055,14 @@
       {
         "text": "Alaska Beacon: Federal government may seek removal of individual Alaskans from state voter rolls (February 13, 2026)",
         "url": "https://alaskabeacon.com/2026/02/13/alaska-permits-federal-government-to-purge-individual-alaskans-from-voter-list/"
+      },
+      {
+        "text": "Alaska Beacon: Alaska Lt. Gov. announces end to contentious voter roll agreement with U.S. Department of Justice",
+        "url": "https://alaskabeacon.com/2026/11/24/alaska-lt-gov-announces-end-to-contentious-voter-roll-agreement-with-u-s-department-of-justice/"
+      },
+      {
+        "text": "Al Jazeera: Alaska ends deal to give voter records to US Justice Department",
+        "url": "https://www.aljazeera.com/news/2026/11/25/alaska-ends-deal-to-give-voter-records-to-us-justice-department"
       }
     ],
     "trackerIds": [
@@ -3747,7 +3756,9 @@
       "Border czar Tom Homan said he was told investigators have a \"strong case\" and, asked whether denaturalization or deportation was possible, answered \"of course,\" the Star Tribune reported. No charges have been filed.",
       "Asked on October 20 whether Omar could be deported, Trump said, \"Well, she could be. She could also go to jail,\" according to the Roll Call Factbase transcript. Omar said she will move out of her Washington home because of threats.",
       "On October 22, after a Justice Department filing listed her as \"Ilhan Nur Said Elmi, a/k/a Ilhan Abdullahi Omar\" without explanation, Trump posted that she \"must IMMEDIATELY resign from Congress\" and that the Democratic Party \"has just conceded her seat.\" No court has made any such finding. Her spokesperson said, \"This is completely false. Ilhan Omar is her real name.\"",
-      "On October 27, in a heavily redacted filing signed by U.S. Attorney Jeanine Pirro, the Justice Department asked Chief Judge James Boasberg to deny, for now, a request by 14 news organizations to unseal the search warrant, arguing that it has not been fully executed: \"Unsealing everything now imperils the investigation.\" The department \"anticipates that a public charging decision will follow,\" prosecutors wrote, The Hill reported. No charges have been filed."
+      "On October 27, in a heavily redacted filing signed by U.S. Attorney Jeanine Pirro, the Justice Department asked Chief Judge James Boasberg to deny, for now, a request by 14 news organizations to unseal the search warrant, arguing that it has not been fully executed: \"Unsealing everything now imperils the investigation.\" The department \"anticipates that a public charging decision will follow,\" prosecutors wrote, The Hill reported. No charges have been filed.",
+      "On November 23 the federal court in Washington unsealed heavily redacted records of the search. They showed investigators sought evidence of potential crimes by Omar going back to 1980 in what prosecutors called a \"preindictment investigation,\" The Hill reported. Prosecutors had told the magistrate judge that House General Counsel Matthew Berry \"refused to be involved in the search\"; Berry called that \"categorically false.\" On November 24 prosecutors filed a correction: \"The United States apologizes for this inadvertent misunderstanding,\" UPI reported, and the filing said Berry \"took no position on the scope of Speech or Debate Clause protections\" (The New Republic).",
+      "Magistrate Judge Matthew Sharbaugh had called the department's argument that lawmakers are unlikely to keep legislative materials at home something that \"blinks reality,\" and required procedures letting Omar assert privilege over seized material, with a further warrant needed before investigators open her devices, UPI reported. Omar has not been charged."
     ],
     "take": "We do not know what the warrant says, and a judge approved it. What we can say is that the president publicly previewed action against a named opponent, and two days later his administration searched her home while voting was under way. Whatever the investigation finds, the timing is the kind of choice the old norm existed to prevent.",
     "sources": [
@@ -3830,6 +3841,18 @@
       {
         "text": "Star Tribune: Justice Department opposes unsealing warrant for search of Rep. Ilhan Omar's D.C. home",
         "url": "https://www.startribune.com/justice-department-opposes-unsealing-warrant-for-search-of-rep-ilhan-omars-dc-home/601906199"
+      },
+      {
+        "text": "The Hill: DOJ apologizes to House’s top lawyer for dispute about Omar home search",
+        "url": "https://thehill.com/regulation/court-battles/6241076-doj-apologizes-house-lawyer-berry/"
+      },
+      {
+        "text": "UPI: DOJ apologizes for false statement to judge in Ilhan Omar probe",
+        "url": "https://www.upi.com/Top_News/US/2026/11/25/ilhan-omar-search-DOJ-apologizes/3041795643222/"
+      },
+      {
+        "text": "The New Republic: DOJ Forced to Apologize for Lying About Detail in Ilhan Omar Case",
+        "url": "https://newrepublic.com/post/218368/department-justice-apologize-lying-detail-ilhan-omar-case"
       }
     ],
     "trackerIds": [
@@ -3868,7 +3891,8 @@
       "The count has moved further from him. With 245,470 first-choice ballots counted, and the AP estimating about 84 percent of ballots counted, Peltola led Sen. Sullivan by 4,250 first-choice votes, 48.8 percent to 47.1 percent, the Alaska Beacon reported on November 11. Newsweek put Heikes at 5,318 votes and Daniel J. Sullivan at 4,027, fewer than Peltola's lead. In a preliminary, partial ranked-choice tabulation by the Beacon, Sen. Sullivan gained a net 906 votes, not enough to overcome her lead. The official ranked-choice tabulation is scheduled for November 18, and the Division of Elections' target date for certification is November 25.",
       "As of November 15, Peltola had 140,637 votes, 559 more than the other three candidates combined and less than 0.1 percent short of the 50 percent needed to win outright, Democracy Docket reported from Division of Elections figures. The race had not been called, and the Justice Department had not yet filed its appeals brief, Democracy Docket reported. On November 16 Trump reposted, without a caption, a clip of Bill O'Reilly saying, \"The Democratic Party in Alaska cheated, and in a big way,\" and, \"that's gonna lead to criminal prosecutions,\" The New Republic reported. The prosecution words are O'Reilly's; the repost is Trump's.",
       "Peltola won with an outright majority, so the state did not have to use ranked-choice tabulation and the votes cast for either Sullivan did not affect the outcome, NBC News reported. On November 19 the department told the Ninth Circuit that \"this case has become moot\" and asked it to vacate Gleason's dismissal rather than uphold it. \"The United States therefore reluctantly acknowledges that there no longer exists any means of determin[ing] whether votes cast for Daniel J. Sullivan were meant to be cast for Senator Sullivan,\" wrote the department in a filing signed by Associate Attorney General Stanley E. Woodward, the Alaska Beacon reported. The League of Women Voters of Alaska and Common Cause, represented by the ACLU, had called the government's theory \"embarrassing and indefensible\" and asked the court to order its lawyers to explain why they should not be sanctioned for a frivolous appeal; no ruling on that request has been reported. Elections Director Carol Beecher said on November 18 that she intends to certify the election next week; the target date is November 25. A separate criminal investigation by the Alaska Bureau of Investigation and the FBI into Daniel J. Sullivan's recruitment is continuing, the Beacon reported, citing the Anchorage Daily News.",
-      "With counting finished, Peltola's margin over Sen. Sullivan was \"more than 12,000 votes,\" and 290,323 votes were cast, a state record for a midterm, Democracy Docket reported on November 19 from Division of Elections data. Sen. Sullivan's campaign said he won't concede at least until the race is certified. Certification, targeted for November 25, had not been reported as of November 23. Democracy Docket discloses that its founder Marc Elias chairs the Elias Law Group, which represents the Peltola campaign."
+      "With counting finished, Peltola's margin over Sen. Sullivan was \"more than 12,000 votes,\" and 290,323 votes were cast, a state record for a midterm, Democracy Docket reported on November 19 from Division of Elections data. Sen. Sullivan's campaign said he won't concede at least until the race is certified. Democracy Docket discloses that its founder Marc Elias chairs the Elias Law Group, which represents the Peltola campaign.",
+      "Alaska's Division of Elections certified the results on Monday, November 23, two days before its target date, Alaska Public Media and the Alaska Beacon reported. Peltola won with just over 50 percent of first-choice votes to Sen. Sullivan's just under 46 percent, a margin of about 12,000 votes; Sullivan had not conceded. Certification opened a five-day window for Sullivan or a group of 10 voters to challenge the result in court, and no challenge had been reported as of November 28. On November 19 Gov. Mike Dunleavy had said on Newsmax that he was not sure Peltola would be seated; Lt. Gov. Nancy Dahlstrom, who administers elections, gave no public sign of sharing that hesitation. Hours after certification she ended the state's voter-data agreement with the Justice Department (see the voter-rolls card)."
     ],
     "take": "A federal lawsuit that asks a court to refuse certification in one direction only, when the government's candidate loses, is not an election-integrity measure. It is a pre-written objection to a result that has not happened yet. A judge threw it out for lack of standing, and once the Democrat had won, the department told the appeals court the case was moot. The point is that the Justice Department filed it at all, that the president says he told it to, and that the attorney general will not say the department would never do the same elsewhere.",
     "sources": [
@@ -4111,6 +4135,14 @@
       {
         "text": "Democracy Docket: Alaska Senate race moves toward certification of Democratic win (live updates, November 19, 2026)",
         "url": "https://www.democracydocket.com/news-alerts/live-updates-alaska-senate-race-moves-toward-certification-of-democratic-win/"
+      },
+      {
+        "text": "Alaska Public Media: Alaska certifies midterm election, starting the clock for challenges and recounts",
+        "url": "https://alaskapublic.org/news/politics/elections/2026-11-23/alaska-certifies-midterm-election-starting-the-clock-for-challenges-and-recounts"
+      },
+      {
+        "text": "Alaska Beacon: Alaska Lt. Gov. announces end to contentious voter roll agreement with U.S. Department of Justice",
+        "url": "https://alaskabeacon.com/2026/11/24/alaska-lt-gov-announces-end-to-contentious-voter-roll-agreement-with-u-s-department-of-justice/"
       }
     ],
     "trackerIds": [
