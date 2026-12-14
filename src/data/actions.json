@@ -391,7 +391,7 @@
   },
   {
     "id": "voter-roll-lawsuits",
-    "title": "The DOJ Sues 30 States and D.C. for Voter Files and Loses All 26 Cases Decided So Far",
+    "title": "The DOJ Sues 30 States and D.C. for Voter Files and Loses Every Case Decided So Far",
     "date": "2026-09-03",
     "category": "data",
     "status": "court",
@@ -409,7 +409,8 @@
       "On September 1 and 2, 2026, reporting described a planned federal voter fraud inquiry in Georgia, and DHS subpoenaed voter files from Secretary of State Brad Raffensperger. The subpoena sought 13 files. Gabe Sterling, Raffensperger's director of special projects, called that relatively modest against Georgia's eight million-plus voters and said other states had received similar requests.",
       "DHS cited more than 24,000 cases flagged by the SAVE system as potential noncitizens on voter rolls since April 2025. A federal court vacated the rebuilt SAVE system as unlawful in June 2026, and when Virginia checked its own SAVE flags, 94% of the people identified as noncitizens were U.S. citizens.",
       "Utah is among the states being sued: its Republican lieutenant governor, Deidre Henderson, offered the public voter list but refused the unredacted one, and the department sued on February 26, 2026 (United States v. Henderson). Utah's own audit had confirmed the citizenship of 99.72% of registered voters. There has been no ruling.",
-      "As of October 16, 2026, ProPublica counted 31 voter-data suits and 26 final rulings, all against the department; four were pending and one state settled. The 26 judges include eight Trump appointees. West Virginia Judge Thomas Johnston, a George W. Bush appointee, wrote, \"Clearly, this demand is devoid of any factual basis.\""
+      "As of October 16, 2026, ProPublica counted 31 voter-data suits and 26 final rulings, all against the department; four were pending and one state settled. The 26 judges include eight Trump appointees. West Virginia Judge Thomas Johnston, a George W. Bush appointee, wrote, \"Clearly, this demand is devoid of any factual basis.\"",
+      "On December 10, 2026, two federal appeals courts heard the department's appeals. In Boston, a First Circuit panel hearing the Maine, Massachusetts, Rhode Island and New Hampshire cases appeared skeptical of its reading of the Civil Rights Act of 1960, the Maine Morning Star reported. In Chicago, Seventh Circuit Judge Michael Scudder, a Trump appointee, said of Wisconsin's case, \"I'm not so sure that any basis flies here,\" and Judge David Hamilton asked the department's lawyer, \"So you're comparing this to Alabama of 1960?\" WPR reported. Neither court has ruled; WPR, citing the State Democracy Research Initiative, counts 28 district court rulings for the states."
     ],
     "sources": [
       {
@@ -467,6 +468,14 @@
       {
         "text": "ProPublica: 'Devoid of Any Factual Basis': Again and Again, Judges Have Dismissed Trump's Voter Data Lawsuits",
         "url": "https://projects.propublica.org/trump-doj-voter-data-lawsuits/"
+      },
+      {
+        "text": "Maine Morning Star: Federal appeals court hears arguments in Trump administration lawsuit over Maine voter file",
+        "url": "https://mainemorningstar.com/2026/12/10/federal-appeals-court-hears-arguments-in-trump-administration-lawsuit-over-maine-voter-file/"
+      },
+      {
+        "text": "WPR (via Urban Milwaukee): Federal Appeals Judges Question DOJ Demand for Wisconsin Voter Data",
+        "url": "https://urbanmilwaukee.com/2026/12/11/federal-appeals-judges-question-doj-demand-for-wisconsin-voter-data/"
       }
     ],
     "trackerIds": [
@@ -1569,7 +1578,8 @@
       "Trump privately told Republicans that banning mail ballots would \"guarantee the midterms.\"",
       "July 23, 2026: with the bill still stalled in the Senate, Trump pressed for as much of the SAVE Act as possible before the August recess. Leavitt said his \"patience is running out\" and named Majority Leader John Thune, who fired back that the White House should get the votes itself.",
       "July 27, 2026: Trump escalated, posting that Thune should not let the Senate \"leave town\" until it passes the SAVE Act \"or, far better still, TERMINATES THE FILIBUSTER.\" Thune again said he does not have the votes for either.",
-      "September 30, 2026: Senate Republicans attached a photo-ID-to-vote requirement, which The Hill calls \"a core element\" of the SAVE America Act, to a bill banning members of Congress from buying new stocks. Cloture failed 53-47 on a party-line vote, short of the 60 needed. The day before, Trump said, \"We must pass, and now can pass in theory very easily, the SAVE America Act.\""
+      "September 30, 2026: Senate Republicans attached a photo-ID-to-vote requirement, which The Hill calls \"a core element\" of the SAVE America Act, to a bill banning members of Congress from buying new stocks. Cloture failed 53-47 on a party-line vote, short of the 60 needed. The day before, Trump said, \"We must pass, and now can pass in theory very easily, the SAVE America Act.\"",
+      "December 10, 2026: the Government Accountability Office found that a White House webpage urging readers to \"urge [their] senator to pass\" the SAVE America Act, with a map that generated emails to senators, violated a ban on using appropriated money for grassroots lobbying, and that the spending also violated the Antideficiency Act. White House Counsel called the review \"inappropriate statutorily\" because minority-party lawmakers requested it. GAO's decisions are not self-enforcing."
     ],
     "take": "You don't hold airport security and housing policy hostage for an election-administration bill unless the bill is the point. By the administration's own private framing, it is: fewer people registering means better Republican math.",
     "sources": [
@@ -1608,12 +1618,21 @@
       {
         "text": "The Hill: John Thune sets data center, stock trading votes to shore up incumbents",
         "url": "https://thehill.com/homenews/senate/6119236-senate-republicans-thune-stock-data-center-votes/"
+      },
+      {
+        "text": "U.S. Government Accountability Office: Executive Office of the President—Application of Anti-Lobbying Provisions to Web Page (B-338155, December 10, 2026)",
+        "url": "https://www.gao.gov/products/b-338155"
+      },
+      {
+        "text": "States Newsroom: White House violated lobbying ban in push for SAVE America Act, watchdog finds",
+        "url": "https://www.newsfromthestates.com/article/white-house-violated-lobbying-ban-push-save-america-act-watchdog-finds"
       }
     ],
     "trackerIds": [
       "trump-save-act-dhs-shutdown-hostage",
       "cornyn-filibuster-save-act",
-      "trump-cancels-housing-bill-signing-save-act-hostage"
+      "trump-cancels-housing-bill-signing-save-act-hostage",
+      "gao-white-house-save-america-act-webpage-anti-lobbying-antideficiency"
     ]
   },
   {
@@ -3500,7 +3519,8 @@
       "The rule would redefine a person's \"usual residence\" as the place they have \"lawfully spent the greatest number of days\" from January 3 to April 1, \"evidenced by\" their tax records. Internal records obtained by Talking Points Memo show Treasury objected that tax data should only corroborate an address, and Commerce overruled it.",
       "It would also restrict demographic questions, calling race, ethnicity and sexual orientation \"immaterial personal characteristics.\" NPR, Roll Call and The New Republic reported the effect would be to stop asking about race and ethnicity for the first time since 1790. Trump, on Truth Social: \"People who are in our Country illegally WILL NOT BE COUNTED IN THE CENSUS.\"",
       "The Fourteenth Amendment apportions House seats by \"the whole number of persons in each State.\" New York Attorney General Letitia James: \"The Constitution is clear. Every person living in the United States, regardless of immigration status, must be counted in the Census.\" In 2019 the Supreme Court blocked a citizenship question on the 2020 census, and a July 2020 order to exclude undocumented immigrants from apportionment was rejected in federal court.",
-      "The effect on seats is contested. A 2020 Pew analysis found excluding undocumented immigrants alone would have moved three House seats, from California, Florida and Texas to Alabama, Minnesota and Ohio; a 2025 PNAS Nexus study found a \"roughly neutral effect on House control and the Electoral College since 1980.\" The rule's broader exclusions have not been modeled, and it governs the 2030 count, not this November's election."
+      "The effect on seats is contested. A 2020 Pew analysis found excluding undocumented immigrants alone would have moved three House seats, from California, Florida and Texas to Alabama, Minnesota and Ohio; a 2025 PNAS Nexus study found a \"roughly neutral effect on House control and the Electoral College since 1980.\" The rule's broader exclusions have not been modeled, and it governs the 2030 count, not this November's election.",
+      "On December 11, 2026, the Justice Department's Office of Legal Counsel withdrew a 1988 opinion that said the Constitution requires the census to count undocumented immigrants, telling the Commerce Department it \"should not continue to rely upon the 1988 Memorandum as reflecting the current views of this Office,\" Politico reported. How that affects the proposed rule, which is still pending, is unclear, and no count has yet excluded anyone."
     ],
     "unprecedented": "NPR, Roll Call and The New Republic reported the rule would stop the census from asking about race and ethnicity for the first time since 1790.",
     "legal": {
@@ -3531,6 +3551,14 @@
       {
         "text": "Newsweek: How Trump's New Census Plan Could Impact Congress and Electoral Votes (September 9, 2026)",
         "url": "https://www.newsweek.com/trump-admin-census-plans-immigrants-race-congress-12421136"
+      },
+      {
+        "text": "Politico: DOJ rolls back guidance that census should count undocumented immigrants",
+        "url": "https://www.politico.com/news/2026/12/11/trump-census-undocumented-immigrants-doj-01207242"
+      },
+      {
+        "text": "Washington Examiner: DOJ reverses guidance requiring census to count illegal immigrants",
+        "url": "https://www.washingtonexaminer.com/news/justice/4832161/doj-reverses-guidance-census-illegal-immigrants/"
       }
     ],
     "trackerIds": [
