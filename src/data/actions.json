@@ -122,7 +122,9 @@
       "On July 9, 2026, Trump removed the last members of the bipartisan Election Assistance Commission, firing Democrats Thomas Hicks and Benjamin Hovland while Republican Christy McCormick was allowed to resign. With zero commissioners, the agency cannot take official action until the Senate confirms replacements.",
       "The EAC certifies voting systems, maintains the national voter registration form, distributes federal election funds, and advises election officials. In March 2025 Trump had ordered it to rewrite the national registration form to require documentary proof of citizenship.",
       "Months earlier, the administration blocked appointments to the EAC's Technical Guidelines Development Committee, leaving nearly half its 15 seats vacant, unprecedented in its 20-year history, with no functioning body to update voting-system security guidelines before the midterms.",
-      "Nevada Secretary of State Cisco Aguilar: it \"will again fall on Secretaries of State... to fill the gap.\""
+      "Nevada Secretary of State Cisco Aguilar: it \"will again fall on Secretaries of State... to fill the gap.\"",
+      "With no commissioners in place, the agency took all 20 translations of the national mail registration form off its website on November 16, 2026, according to a lawsuit filed on December 14 by the League of United Latin American Citizens and the National Partnership for New Americans. They included Spanish, Chinese, Vietnamese, Arabic, Somali and Navajo. The complaint says the removal came \"two business days after DOJ published its English-Only Policy,\" a memo saying agencies \"should strive to operate solely in English.\"",
+      "The groups say the commission could not properly make that decision without commissioners, and want a judge to restore the forms. The Justice Department memo does not mention elections, the English form is still available, and no court had ruled on the suit as of December 16."
     ],
     "sources": [
       {
@@ -140,11 +142,24 @@
       {
         "text": "Democracy Docket: Trump admin blocks appointments to EAC Voting Equipment Standards Committee",
         "url": "https://www.democracydocket.com/news-alerts/trump-adminstration-block-appointments-eac-voting-equipment-standards-committee/"
+      },
+      {
+        "text": "NOTUS (via The Washington Sun): Lawsuit Seeks to Restore Language Assistance for Voters",
+        "url": "https://www.washingtonsun.com/legal/lawsuit-restore-language-voters"
+      },
+      {
+        "text": "Democracy Docket: Trump administration illegally removed multilingual voter resources, new lawsuit charges",
+        "url": "https://www.democracydocket.com/news-alerts/trump-administration-illegally-removed-multilingual-voter-resources-new-lawsuit-charges/"
+      },
+      {
+        "text": "Federal Register: Attorney General Memorandum on Implementing English as the Official Language; Request for Information (November 12, 2026)",
+        "url": "https://www.federalregister.gov/documents/2026/11/12/2026-22966/attorney-general-memorandum-on-implementing-english-as-the-official-language-request-for-information"
       }
     ],
     "trackerIds": [
       "trump-fires-election-assistance-commission-quorum",
-      "eac-voting-standards-committee-blocked"
+      "eac-voting-standards-committee-blocked",
+      "eac-removes-translated-voter-registration-forms-english-only-lawsuit"
     ],
     "unprecedented": "Nearly half the standards committee's seats vacant is unprecedented in its 20-year history, and the commission itself now has zero members and cannot act."
   },
@@ -246,7 +261,7 @@
       "A hearing on a longer-lasting preliminary injunction is set for September 3, 2026. The executive order's separate provision directing DHS to compile lists of eligible voters and send them to states was not blocked and remains in effect.",
       "On September 1, 2026, Sen. Richard Blumenthal released a USPS official's account of how the ballot portal is being built. The whistleblower called the work \"secretive, rushed, chaotic, and fundamentally flawed,\" said USPS compressed into weeks a system that normally takes nine months to a year, and said testing procedures for the platform were eliminated to meet deadlines described as impossible.",
       "The operational detail that matters most: according to the account, if a state delivers a batch of 10,000 ballots and USPS cannot match a single one against the portal, USPS would refuse to mail the other 9,999 and expect the state to take the whole batch back to fix the one.",
-      "The official warned that \"potentially millions of American voters may not receive their mail-in ballot this election cycle in a timely manner, or at all.\" Blumenthal's letter also alleges USPS kept building the portal while injunctions barred implementation, describing a \"pattern of defiance of court orders.\" USPS has not publicly rebutted the technical claims.",
+      "The official warned that \"potentially millions of American voters may not receive their mail-in ballot this election cycle in a timely manner, or at all.\" Blumenthal's letter also alleges USPS kept building the portal while injunctions barred implementation, describing a \"pattern of defiance of court orders.\"",
       "On September 4, 2026, after a hearing the day before, Judge Indira Talwani replaced her August 27 temporary restraining order with a preliminary injunction. It blocks the mandatory Outbound and Return Federal Ballot Mail Envelope Standards, mandatory registration for the Postal Service Federal Ballot Mail Portal, mandatory voter enrollment in that portal, and parts of the Outbound Federal Ballot Mail Verification procedures. The plaintiffs are the League of Women Voters of Massachusetts and a multistate group led by California.",
       "Talwani's reasoning was structural: \"Congress has never delegated its Elections Clause power to the USPS.\" She found the rule \"clashes with Congress's statutory scheme, and is unconstitutional where it intrudes not only on Congress's Elections Clause powers but also that power left to the States.\"",
       "On the timing she wrote that implementation \"less than seventy days before the November 2026 election threatens disenfranchisement of millions of United States citizens who seek to vote by mail,\" while \"the record includes no evidence relating to fraudulent mail voting to support the rushed implementation of the Final Rule.\"",
@@ -259,9 +274,11 @@
       "Trump's fuller post the next morning called the order \"a big loss for Republicans, and America itself,\" saying it \"makes cheating by the Radical Left 'Dumocrats,' on Mail-In Ballots, a much easier thing to do,\" and that \"This Supreme Court is bullied and cajoled by the Radical Left.\" CBS News reported Trump himself voted by mail in Florida this year.",
       "Attorney General Todd Blanche said the administration would comply, but that \"President Trump's efforts to make sure that we have free and fair elections are not going to stop just in November or after or thereafter. So I expect you're going to see that work continue.\"",
       "On September 17, 2026, Postmaster General David Steiner told the Associated Press the Postal Service had stopped building the system. \"There's an injunction so we're not doing anything,\" he said. A memo to all postal employees the previous day said the agency would \"not be enforcing any of these new rules in the 2026 federal election,\" and that \"First and foremost, for Election Mail it is business as usual.\"",
-      "Steiner said he had planned to launch the citizenship-check portal around September 15. He also said the Postal Service will keep pushing states toward barcoded ballot envelopes in future cycles through pricing rather than a mandate: \"If you use the barcode in the envelope, we'll charge you a lower price. If you don't, we're going to charge you a higher price.\" The scheme is paused for this election, not abandoned."
+      "Steiner said he had planned to launch the citizenship-check portal around September 15. He also said the Postal Service will keep pushing states toward barcoded ballot envelopes in future cycles through pricing rather than a mandate: \"If you use the barcode in the envelope, we'll charge you a lower price. If you don't, we're going to charge you a higher price.\" The scheme is paused for this election, not abandoned.",
+      "In a report dated December 9, 2026, the Postal Service's inspector general confirmed the central claim. Clerks would have checked a sample of 30 ballots from each mailing under a \"zero-percent failure\" rule, and if one was not on the state's list the whole mailing would have been refused. The report's own example is a mailing of 10,000. Only limited tests of the portal's connections to other systems had been done by late August, and \"many failed.\" The portal never went live.",
+      "The Postal Service replied that \"The OIG audited a process that had not been finalized.\" The inspector general took no position on the claim that the agency defied the courts: \"This report does not determine whether the Postal Service violated a court order.\""
     ],
-    "take": "The legal fight and the practical one have separated, and the practical one now has a number attached. Talwani blocked the rule on both the law and the calendar, and a postal official has since described a system built in weeks instead of a year with its testing removed. Note what the batch rule would do if it holds: one unmatched record does not delay one ballot, it returns ten thousand. Whether the rule survives appeal matters less to November than whether the machinery behind it works at all, and the people building it are saying it does not.",
+    "take": "The portal never went live, and now the Postal Service's own watchdog has described what it would have done. One ballot in a sample of 30 fails the match, and the whole mailing goes back. A clerical error would have been enough. The Supreme Court's order covered only this year's elections, and the Postmaster General says the agency will keep pushing barcoded envelopes, so the design is worth remembering before the next one.",
     "sources": [
       {
         "text": "CNN: Postal Service won't deliver mail ballots for states that don't hand over voter lists, under plan for Trump directive",
@@ -374,6 +391,14 @@
       {
         "text": "AP: Postal Service chief says work stopped on computer system key to Trump effort to limit mail voting",
         "url": "https://apnews.com/article/trump-mail-ballot-us-postal-service-995f98147fbb49fb71696be824abff95"
+      },
+      {
+        "text": "U.S. Postal Service Office of Inspector General: Review of the Postal Service Federal Ballot Mail Portal and Ballot Verification Process, Report No. 26-117-1-R27 (December 9, 2026)",
+        "url": "https://www.uspsoig.gov/sites/default/files/reports/2026-12/26-117-1-r27.pdf"
+      },
+      {
+        "text": "States Newsroom: USPS planned to comply with Trump order to withhold ballots over errors, watchdog finds",
+        "url": "https://www.newsfromthestates.com/article/usps-planned-comply-trump-order-withhold-ballots-over-errors-watchdog-finds"
       }
     ],
     "trackerIds": [
@@ -1118,16 +1143,18 @@
   },
   {
     "id": "dhs-grants-leverage",
-    "title": "Homeland Security Money Became Election Leverage, and a Judge Threw the Conditions Out",
+    "title": "Homeland Security Money Became Election Leverage, and Two Judges Threw the Conditions Out",
     "date": "2026-06-22",
     "category": "data",
-    "status": "court",
+    "status": "blocked",
     "facts": [
       "In June 2026 the administration moved to condition more than $1 billion in DHS grants, money that funds state and local terrorism prevention, infrastructure protection, and disaster preparedness, on states adopting its election changes.",
       "To keep the funding, states would have to switch to hand-marked paper ballots and run their voter rolls through the contested DHS citizenship database. Refusers reportedly face roughly a 20% cut.",
       "Jurisdictions forced to change include Delaware, Georgia, Nevada, South Carolina, and Los Angeles County. A former DOJ lawyer predicted the requirements \"will be blocked in the courts.\"",
       "On July 23, 2026, more than two dozen states sued in federal court in Rhode Island over the conditions, which by then extended to FEMA disaster aid: to keep the money, states would have to verify voter citizenship through a federal database, move toward hand-marked paper ballots, run federally prescribed election audits, and cooperate with ICE. The states argue conditioning appropriated funds this way violates the Administrative Procedure Act and the Constitution's Spending Clause.",
-      "On September 28, 2026, U.S. District Judge Amir Ali vacated the election conditions and the 20 percent holdback in the FY2026 Homeland Security Grant Program, which affected over $200 million, in a suit by Nashville, Columbus and four Texas counties, and refused to limit the relief to those plaintiffs. \"The statute does not authorize FEMA to withhold counterterrorism grants until states and high-risk urban areas achieve policy objectives on their own dime,\" he wrote. The states' separate suit over conditions on disaster aid is still pending."
+      "On September 28, 2026, U.S. District Judge Amir Ali vacated the election conditions and the 20 percent holdback in the FY2026 Homeland Security Grant Program, which affected over $200 million, in a suit by Nashville, Columbus and four Texas counties, and refused to limit the relief to those plaintiffs. \"The statute does not authorize FEMA to withhold counterterrorism grants until states and high-risk urban areas achieve policy objectives on their own dime,\" he wrote. The government appealed to the D.C. Circuit, and on October 26 Ali refused to pause his ruling.",
+      "On December 14, 2026, the states won their own suit. Chief Judge Mary S. McElroy of the federal court in Rhode Island, a Trump appointee, barred FEMA and DHS from imposing the election conditions, or anything \"materially similar,\" on the 25 states and the District of Columbia that sued. She also struck down the immigration conditions and a rule letting FEMA cancel grants that no longer fit its priorities, finding all three \"arbitrary and capricious.\"",
+      "FEMA had told states in October that it was rescinding the election conditions, but that they would become \"immediately effective\" again if Ali's ruling were overturned, the AP reported. A FEMA spokesperson called McElroy's decision \"another attempt to obstruct President Trump's agenda and the will of the American people.\" No appeal of her ruling had been reported as of December 16."
     ],
     "sources": [
       {
@@ -1149,6 +1176,18 @@
       {
         "text": "Memorandum Opinion, Metropolitan Government of Nashville and Davidson County v. DHS (D.D.C., Sept. 28, 2026)",
         "url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.295627/gov.uscourts.dcd.295627.42.0.pdf"
+      },
+      {
+        "text": "AP (via U.S. News): Judge Again Orders Trump Administration to Remove Immigration Enforcement Rules From FEMA Grants",
+        "url": "https://www.usnews.com/news/politics/articles/2026-12-14/judge-again-orders-trump-administration-to-remove-immigration-enforcement-rules-from-fema-grants"
+      },
+      {
+        "text": "Democracy Docket: Trump bid to use FEMA funds to dictate state election rules is permanently blocked",
+        "url": "https://www.democracydocket.com/news-alerts/trump-bid-to-use-fema-funds-to-dictate-state-election-rules-is-permanently-blocked/"
+      },
+      {
+        "text": "U.S. District Court for the District of Columbia: Order Denying Motion for Stay Pending Appeal, No. 1:26-cv-02886 (October 26, 2026)",
+        "url": "https://www.democracydocket.com/wp-content/uploads/2026/09/2026-10-26-Order-denying-motion-for-stay-pending-appeal.pdf"
       }
     ],
     "trackerIds": [
@@ -1157,7 +1196,7 @@
     ],
     "legal": {
       "level": "ruled",
-      "basis": "On September 28, 2026 a federal judge held that FEMA exceeded its statutory authority by conditioning counterterrorism grants on election-administration changes, and vacated the conditions."
+      "basis": "On September 28, 2026 a federal judge held that FEMA exceeded its statutory authority by conditioning counterterrorism grants on election-administration changes, and vacated the conditions. On December 14 a second judge barred them for 25 states and the District of Columbia, finding the challenged conditions \"arbitrary and capricious.\""
     }
   },
   {
