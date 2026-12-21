@@ -4475,5 +4475,45 @@
       "doj-sues-alaska-block-senate-certification-if-sullivan-loses-two-sullivans"
     ],
     "doubt": true
+  },
+  {
+    "id": "classified-fraud-report",
+    "title": "Trump Calls the Elections 'Rigged' and Says a Fraud Report Is Done but 'Temporarily Classified'",
+    "date": "2026-12-20",
+    "category": "narrative",
+    "status": "record",
+    "facts": [
+      "On December 20, Trump wrote on Truth Social that his administration had submitted a \"Report on Election Fraud and Foreign Election Interference\" that is \"comprehensive and highly accurate\" and, \"at this moment, temporarily classified, but will be declassified at the appropriate time,\" The Hill reported. He thanked Director of National Intelligence Jay Clayton and said the White House Government Transparency Task Force's time \"has been extended because their findings are extensive.\" He gave no further details, The Hill and the Guardian reported.",
+      "That night he shared a statement from the intelligence office and wrote, \"This is a big deal. Our Elections are rigged. Mail-In Votes, and much else, are out of control. Thank you to Jay Clayton!\" TheGrio and Democracy Docket reported.",
+      "The intelligence office's own statement, posted late on December 18, says the intelligence community \"completed its required assessment of the 2026 midterm elections today\" and is sending the classified report to the president, Cabinet members and Congress, One America News reported. A first-term executive order requires that assessment within 45 days of an election and directs it at foreign interference.",
+      "The statement does not call it a fraud report, no outlet the tracker reviewed reports any finding of fraud in it, and nothing from it has been released. On election night Trump had told The New York Times he was \"absolutely willing\" to accept the results, One America News noted (see the November 9 card)."
+    ],
+    "take": "Six weeks after his party lost Congress, the president is pointing to a document no one outside the government can read as support for the word \"rigged.\" Until it is released, the claim cannot be checked, and the only public description of the assessment, the intelligence office's own, says nothing about fraud.",
+    "sources": [
+      {
+        "text": "The Hill: Trump submits report on election fraud",
+        "url": "https://thehill.com/homenews/administration/6293261-trump-announces-voter-fraud-report/"
+      },
+      {
+        "text": "The Guardian: Trump claims US report on election fraud and foreign interference submitted",
+        "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference"
+      },
+      {
+        "text": "One America News: Trump: Election fraud and foreign interference report submitted, to be 'declassified at the appropriate time'",
+        "url": "https://www.oann.com/newsroom/trump-election-fraud-and-foreign-interference-report-submitted-to-be-declassified-at-the-appropriate-time/"
+      },
+      {
+        "text": "Democracy Docket: Trump posts barrage of false voting claims after promising 'election fraud' report",
+        "url": "https://www.democracydocket.com/news-alerts/trump-posts-barrage-of-false-voting-claims-after-promising-election-fraud-report/"
+      },
+      {
+        "text": "TheGrio: 'Petty, delusional sore loser': Trump faces backlash after claiming 2026 midterm elections were 'rigged'",
+        "url": "https://thegrio.com/2026/12/21/trump-2026-midterm-election-rigged-backlash/"
+      }
+    ],
+    "trackerIds": [
+      "trump-elections-rigged-classified-election-fraud-report"
+    ],
+    "doubt": true
   }
 ]
